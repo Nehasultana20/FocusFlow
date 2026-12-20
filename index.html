@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow | Student Task Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">FocusFlow <span class="my-name">~Neha</span></div>
+            <span class="tag">STUDENT PRODUCTIVITY</span>
+        </header>
+
+        <main>
+            <section class="welcome">
+                <p class="small-heading">YOUR PERSONAL WORKSPACE</p>
+                <h1>Plan your day.<br><span>Achieve your goals.</span></h1>
+                <p class="subtitle">
+                    Keep track of your tasks and make every day productive.
+                </p>
+            </section>
+
+            <section class="task-container">
+
+                <div class="section-heading">
+                    <h2>My Tasks</h2>
+                    <span class="today-label">MY DAILY PLANNER</span>
+                </div>
+
+                <div class="input-area">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What do you need to get done?"
+                    >
+                    <button id="addTaskBtn">+ Add Task</button>
+                </div>
+
+                <p id="message"></p>
+
+                <div class="task-stats">
+
+                    <div class="stat-card">
+                        <span>Total Tasks</span>
+                        <h2 id="totalTasks">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Completed</span>
+                        <h2 id="completedTasks">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Pending</span>
+                        <h2 id="pendingTasks">0</h2>
+                    </div>
+
+                </div>
+
+                <div class="list-heading">
+                    <h3>Your Task List</h3>
+                    <span>Stay consistent!</span>
+                </div>
+
+                <ul id="taskList"></ul>
+
+            </section>
+        </main>
+
+        <footer>
+            Made with focus and dedication.
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
